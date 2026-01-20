@@ -1,0 +1,15 @@
+rajib@cntsys-51 MINGW64 ~ (master)
+rajib@cntsys-51 MINGW64 ~ (master)
+$ cd F:/
+rajib@cntsys-51 MINGW64 /f (main)
+rajib@cntsys-51 MINGW64 /f (main)
+$ cd project_01
+rajib@cntsys-51 MINGW64 /f/project_01 (main)
+rajib@cntsys-51 MINGW64 /f/project_01/demo (main)
+$ cd springapp-3
+rajib@cntsys-51 MINGW64 /f/project_01/demo/springapp-3 (main)
+$
+
+rajib@cntsys-51 MINGW64 /f/project_01/demo/springapp-3 (main)
+$ git init
+Initialized empty Git repository in F:/project_01/demo/springapp-3/.git/
